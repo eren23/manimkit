@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manimkit"
+version = "0.1.0"
+description = "An agent-friendly toolkit for producing Manim explainer videos. Ready-to-use themes, primitives, render pipeline, and CLI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "manimkit contributors" }]
+keywords = ["manim", "animation", "video", "explainer", "llm", "agent", "tooling"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = [
+    "manim>=0.18.1",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+paper = ["Pillow>=10.0"]
+dev = ["pytest>=7.4"]
+
+[project.urls]
+Homepage = "https://github.com/eren23/manimkit"
+Documentation = "https://github.com/eren23/manimkit/blob/main/docs/AGENTS.md"
+
+[project.scripts]
+manimkit = "manimkit.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "." }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["manimkit*"]
+
+[tool.setuptools.package-data]
+manimkit = [
+    "scaffolding/templates/*.tpl",
+    "scaffolding/templates/**/*.tpl",
+]

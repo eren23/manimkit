@@ -1,0 +1,13 @@
+{
+  "project_id": "03_pipeline_diagram",
+  "title": "Pipeline Diagram",
+  "subtitle": "Boxes, arrows, callouts",
+  "theme": "dark",
+  "quality": "-ql",
+  "tags": ["example", "diagram"],
+  "scene_order": [
+    {"file": "scenes/scene01_intro.py", "class": "IntroScene", "title": "Intro"},
+    {"file": "scenes/scene02_pipeline.py", "class": "PipelineScene", "title": "Pipeline"},
+    {"file": "scenes/scene03_callout.py", "class": "CalloutScene", "title": "Callout"}
+  ]
+}

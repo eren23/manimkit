@@ -1,0 +1,13 @@
+{
+  "project_id": "02_bar_chart",
+  "title": "Bar Chart Walkthrough",
+  "subtitle": "Title -> bars -> takeaway",
+  "theme": "dark",
+  "quality": "-ql",
+  "tags": ["example", "chart"],
+  "scene_order": [
+    {"file": "scenes/scene01_intro.py", "class": "IntroScene", "title": "Intro"},
+    {"file": "scenes/scene02_chart.py", "class": "ChartScene", "title": "Chart"},
+    {"file": "scenes/scene03_takeaway.py", "class": "TakeawayScene", "title": "Takeaway"}
+  ]
+}

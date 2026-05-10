@@ -1,0 +1,13 @@
+{
+  "project_id": "01_hello_world",
+  "title": "Hello, manimkit",
+  "subtitle": "The minimal three-scene video",
+  "theme": "dark",
+  "quality": "-ql",
+  "tags": ["example", "tutorial"],
+  "scene_order": [
+    {"file": "scenes/scene01_title.py", "class": "TitleScene", "title": "Title"},
+    {"file": "scenes/scene02_body.py", "class": "BodyScene", "title": "Body"},
+    {"file": "scenes/scene03_outro.py", "class": "OutroScene", "title": "Outro"}
+  ]
+}
